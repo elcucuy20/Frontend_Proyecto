@@ -16,6 +16,8 @@ menu = [
     { label: 'Usuarios', path: '/usuarios' },
     { label: 'Formularios', path: '/formularios' },
     { label: 'Servicio API', path: '/Servicio Api' },
+    { label: 'Contacto', path: '/contacto' },
+    { label: 'Eventos', path: '/padre' },
     { label: 'Acerca de', path: '/acerca' }
   ];
 }

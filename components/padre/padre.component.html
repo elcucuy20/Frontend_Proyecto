@@ -1,0 +1,9 @@
+<h2>Comunicación entre componentes</h2>
+
+<app-hijo
+
+  [mensaje]="mensajeParaHijo"
+  (mensajeEnviado)="recibirMensaje($event)">
+</app-hijo>
+
+<p><strong>Mensaje recibido del hijo:</strong> {{ mensajeRecibido }}</p>
