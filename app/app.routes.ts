@@ -1,22 +1,21 @@
 import { Routes } from '@angular/router';
-
-import { Comp1} from '../components/comp1/comp1';
-import { CompoPadreComponent } from '../components/compo-padre-component/compo-padre-component';
-import { AcercaDe} from '../components/acerca-de/acerca-de';
-import { FormularioComponent } from './formulario/formulario';
-import { UsersComponent } from '../components/users/users';
-import { ContactoComponent } from '../components/contacto/contacto.component';
-import { PadreComponent } from '../components/padre/padre.component';
-
+import { InicioComponent } from './components/inicio-component/inicio-component';
+import { ProductosComponent } from './components/productos-component/productos-component';
+import { ModificarPComponent } from './components/modificar-p-component/modificar-p-component';
+import { EntradasComponent } from './components/entradas-component/entradas-component';
+import { SalidasComponent } from './components/salidas-component/salidas-component';
+import { ProveedoresComponent } from './components/proveedores-component/proveedores-component';
+import { ReportesComponent } from './components/reportes-component/reportes-component';
 
 export const routes: Routes = [
-  { path: '', redirectTo: '/home', pathMatch: 'full' }, // redirección inicial
-  { path: 'home', component: Comp1 },
-  { path: 'usuarios', component: CompoPadreComponent },
-  { path: 'formularios', component: FormularioComponent },
-  { path: 'Servicio Api', component: UsersComponent },
-  { path: 'contacto', component: ContactoComponent },
-  { path: 'padre', component: PadreComponent },
-  { path: 'acerca', component: AcercaDe },
-  { path: '**', redirectTo: '/home' } // ruta por defecto si no existe
+  { path: '', redirectTo: '/inicio', pathMatch: 'full' }, // redirección inicial
+  { path: 'inicio', component: InicioComponent },
+  { path: 'productos', component: ProductosComponent },
+  { path: 'modificar', component: ModificarPComponent },
+  { path: 'entrada', component: EntradasComponent },
+  { path: 'salida', component: SalidasComponent },
+  { path: 'proveedores', component: ProveedoresComponent },
+  { path: 'reportes', component: ReportesComponent },
+  { path: '**', redirectTo: '/inicio' } // ruta por defecto si no existe
 ];
+

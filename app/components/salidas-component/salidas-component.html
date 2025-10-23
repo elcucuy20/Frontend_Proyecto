@@ -1,0 +1,49 @@
+<div class="contenedor">
+  <h2>SALIDAS DE INVENTARIO</h2>
+  <h3>Registrar salida de producto</h3>
+
+  <form (ngSubmit)="registrarSalida()">
+    <label>Producto:</label>
+    <input type="text" [(ngModel)]="nuevaSalida.producto" name="producto" required placeholder="Ej: Coca Cola 3L">
+
+    <label>Fecha:</label>
+    <input type="date" [(ngModel)]="nuevaSalida.fecha" name="fecha" required>
+
+    <label>Cantidad:</label>
+    <input type="number" [(ngModel)]="nuevaSalida.cantidad" name="cantidad" required min="1">
+
+    <label>Motivo:</label>
+    <select [(ngModel)]="nuevaSalida.motivo" name="motivo" required>
+      <option value="" disabled selected>Selecciona un motivo</option>
+      <option value="Venta">Venta</option>
+      <option value="Devolución">Devolución</option>
+      <option value="Pérdida">Pérdida</option>
+      <option value="Uso interno">Uso interno</option>
+    </select>
+
+    <button type="submit">❌ Registrar salida</button>
+  </form>
+
+  <hr>
+
+  <h3>Historial de salidas</h3>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Fecha</th>
+        <th>Producto</th>
+        <th>Cantidad</th>
+        <th>Motivo</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of salidas">
+        <td>{{ s.fecha }}</td>
+        <td>{{ s.producto }}</td>
+        <td>{{ s.cantidad }}</td>
+        <td>{{ s.motivo }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

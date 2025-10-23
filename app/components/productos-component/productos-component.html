@@ -1,0 +1,30 @@
+<div class="contenedor">
+    <h3 style="text-align: center;">PRODUCTOS</h3>
+
+
+    <div *ngFor="let p of datos.producto">
+        <form>
+            <label for="id">ID: </label>
+            <input type="text" style="width: 30px;" [value]="p.id" name="id" readonly>
+
+            <label for="nombre">Producto: </label>
+            <input type="text" [value]="p.nombreP" name="nombre" readonly>
+
+            <label for="id">Stock: </label>
+            <input type="text" style="width: 30px;" [value]="p.stock" name="stock" readonly>
+
+            <label for="id">Precio: </label>
+            <input type="text" style="width: 30px; margin-right: 0px;" [value]="p.Precio" name="id" readonly>$
+            
+            <label for="id" style="margin-left: 15px;">Caducidad: </label>
+            <input type="text" [value]="p.Caducidad" name="id" readonly>
+
+            <label for="id">Volumen: </label>
+            <input type="text" style="width: 40px;" [value]="p.Volumen" name="id" readonly>
+            
+            <label for="id">Proveedor: </label>
+            <input type="text" [value]="p.Proveedor" name="id" readonly>
+        </form>
+    </div>
+</div>
+

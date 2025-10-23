@@ -1,0 +1,60 @@
+/* Contenedor general */
+.contenedor {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #f8fafc; /* Azul muy claro */
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Título */
+.contenedor h3 {
+    text-align: center;
+    color: #1e3a8a; /* Azul oscuro */
+    margin-bottom: 20px;
+}
+
+/* Contenedor de cada producto */
+.contenedor form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #ffffff;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto al pasar el mouse */
+.contenedor form:hover {
+    transform: scale(1.01);
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Etiquetas */
+.contenedor label {
+    font-weight: bold;
+    color: #334155;
+    font-size: 14px;
+}
+
+/* Inputs */
+.contenedor input {
+    padding: 5px 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    background-color: #f1f5f9;
+    font-size: 14px;
+}
+
+/* Para que los inputs no sobresalgan */
+.contenedor input[readonly] {
+    background-color: #e2e8f0;
+    color: #475569;
+}
+

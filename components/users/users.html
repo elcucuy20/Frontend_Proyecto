@@ -1,9 +1,0 @@
-<div class="container">
-  <h2>Lista de Usuarios (desde API o LocalStorage)</h2>
-  <button (click)="limpiar()">Limpiar almacenamiento</button>
-
-  <div *ngIf="cargando">Cargando datos...</div>
-
-  <app-user-card *ngFor="let u of usuarios" [user]="u"></app-user-card>
-</div>
-

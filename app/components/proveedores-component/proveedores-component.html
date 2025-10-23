@@ -1,0 +1,62 @@
+<div class="contenedor">
+  <h2>📦 Proveedores</h2>
+
+  <!-- Formulario de registro de proveedor -->
+  <h3>Registrar nuevo proveedor</h3>
+  <form (ngSubmit)="agregarProveedor()">
+    <label>Nombre:</label>
+    <input type="text" [(ngModel)]="nuevoProveedor.nombre" name="nombre" required>
+
+    <label>Contacto:</label>
+    <input type="text" [(ngModel)]="nuevoProveedor.contacto" name="contacto" placeholder="Teléfono o correo" required>
+
+    <label>Producto que suministra:</label>
+    <input type="text" [(ngModel)]="nuevoProveedor.producto" name="producto" required>
+
+    <button type="submit">➕ Agregar Proveedor</button>
+  </form>
+
+  <hr>
+
+  <!-- Tabla de proveedores -->
+  <h3>Lista de proveedores registrados</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Contacto</th>
+        <th>Producto que suministra</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let prov of proveedores">
+        <td>{{ prov.nombre }}</td>
+        <td>{{ prov.contacto }}</td>
+        <td>{{ prov.producto }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr>
+
+  <!-- Historial de pedidos -->
+  <h3>📜 Historial de compras o pedidos</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Fecha</th>
+        <th>Proveedor</th>
+        <th>Producto</th>
+        <th>Cantidad</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of pedidos">
+        <td>{{ p.fecha }}</td>
+        <td>{{ p.proveedor }}</td>
+        <td>{{ p.producto }}</td>
+        <td>{{ p.cantidad }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

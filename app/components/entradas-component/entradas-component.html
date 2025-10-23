@@ -1,0 +1,57 @@
+<h3>ENTRADAS</h3>
+
+<h2>Agregar Producto al Inventario</h2>
+
+<form (ngSubmit)="agregarProducto()">
+  <label>ID:</label>
+  <input type="number" [(ngModel)]="nuevoProducto.id" name="id" required>
+
+  <label>Nombre del Producto:</label>
+  <input type="text" [(ngModel)]="nuevoProducto.nombreP" name="nombreP" required>
+
+  <label>Stock:</label>
+  <input type="number" [(ngModel)]="nuevoProducto.stock" name="stock" required>
+
+  <label>Precio:</label>
+  <input type="number" [(ngModel)]="nuevoProducto.Precio" name="precio" required>
+
+  <label>Caducidad:</label>
+  <input type="date" [(ngModel)]="nuevoProducto.Caducidad" name="caducidad" required>
+
+  <label>Volumen:</label>
+  <input type="text" [(ngModel)]="nuevoProducto.Volumen" name="volumen" required>
+
+  <label>Proveedor:</label>
+  <input type="text" [(ngModel)]="nuevoProducto.Proveedor" name="proveedor" required>
+
+  <button type="submit">➕ Agregar Producto</button>
+</form>
+
+<hr>
+<div style="justify-self: center;">
+  <h2 style="text-align: center;">Inventario Actual</h2>
+<table border="1">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Stock</th>
+      <th>Precio</th>
+      <th>Caducidad</th>
+      <th>Volumen</th>
+      <th>Proveedor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let item of productos">
+      <td>{{ item.id }}</td>
+      <td>{{ item.nombreP }}</td>
+      <td>{{ item.stock }}</td>
+      <td>{{ item.Precio }}</td>
+      <td>{{ item.Caducidad }}</td>
+      <td>{{ item.Volumen }}</td>
+      <td>{{ item.Proveedor }}</td>
+    </tr>
+  </tbody>
+</table>
+</div>

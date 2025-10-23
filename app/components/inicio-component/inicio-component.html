@@ -1,0 +1,56 @@
+<div class="contenedor">
+  <h1 class="titulo">Mi tiendita</h1>
+  <h3 style="text-align: center;">Resumen general</h3>
+<div class="Tabla_resumen">
+    <table border="1">
+  <thead>
+    <tr>
+      <th *ngFor="let col of columnas">{{ col }}</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let item of productos">
+      <td *ngFor="let col of columnas">{{ item[col] }}</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div class="tarjetas">
+  <div class="card">
+    <h3>Total de Productos</h3>
+    <p>{{ totalProductos }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Total de Unidades en Stock</h3>
+    <p>{{ totalStock }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Productos con Stock Bajo</h3>
+    <p>{{ stockBajo.length }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Producto más caro</h3>
+    <p>{{ productoMasCaro.nombreP }} - ${{ productoMasCaro.Precio }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Producto más barato</h3>
+    <p>{{ productoMasBarato.nombreP }} - ${{ productoMasBarato.Precio }}</p>
+  </div>
+</div>
+
+
+<!-- Mostrar productos con stock bajo -->
+<div *ngIf="stockBajo.length > 0">
+  <h2>⚠️ Productos con poco stock (menos de 10)</h2>
+  <ul>
+    <li *ngFor="let p of stockBajo">
+      {{ p.nombreP }} - Stock: {{ p.stock }}
+    </li>
+  </ul>
+</div>
+</div>

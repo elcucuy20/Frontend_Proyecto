@@ -1,23 +1,13 @@
-import { Component, signal, Input } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { Comp1 } from '../components/comp1/comp1';
-import { CompoPadreComponent } from '../components/compo-padre-component/compo-padre-component';
-import { EncabezadoComponent } from '../components/encabezado/encabezado.component';
-import { UsersComponent } from '../components/users/users';
-import { UserCardComponent } from '../components/users-card/users-card';
-
+import { EncabezadoComponent } from './components/encabezado-component/encabezado-component';
 
 @Component({
-  selector: 'app-root',   //nombre de componente
-  standalone: true,
-  imports: [RouterOutlet, EncabezadoComponent, Comp1,
-    CompoPadreComponent, UsersComponent,UserCardComponent],
+  selector: 'app-root',
+  imports: [RouterOutlet, EncabezadoComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-
-
 export class App {
-  protected readonly title = signal('Bienvenidos Todos');
-
+  protected readonly title = signal('Tienda');
 }
